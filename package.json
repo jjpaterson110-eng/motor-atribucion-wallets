@@ -1,0 +1,27 @@
+{
+  "name": "motor-atribucion-wallets",
+  "version": "1.0.0",
+  "description": "Atribución de entidades on-chain en Solana: encuentra y ordena las wallets que probablemente controla un mismo actor a partir de pistas parciales.",
+  "type": "module",
+  "bin": {
+    "atribuir": "./atribuir.mjs"
+  },
+  "scripts": {
+    "demo": "node atribuir.mjs --caso datos/caso-demo.json",
+    "generar-demo": "node datos/generar-demo.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "keywords": [
+    "solana",
+    "blockchain-analytics",
+    "entity-attribution",
+    "kyt",
+    "aml",
+    "compliance"
+  ],
+  "author": "Juan José Giraldo Aristizabal",
+  "license": "MIT"
+}

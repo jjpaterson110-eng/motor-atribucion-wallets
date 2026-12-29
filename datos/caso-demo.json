@@ -1,0 +1,23 @@
+{
+  "titulo": "Demo sintética: un operador con 5 wallets",
+  "dataset": "demo.json",
+  "nombre": "demo-atribucion",
+  "token": [
+    "5WtxzQcb5eLKFDjZoPVcWgRu9D8V5PxUPcW5h4Jia5Fj"
+  ],
+  "conocida": [
+    "pxjJUJB2pBS5iCPGB1wsNwAEW66MaycQKoFmuJ6dsVdC",
+    "vdsRW4sZYMjnXqcZt93obgkiFavQyqyXrwz9RX5G2Emu"
+  ],
+  "desde": "2026-06-15 14:02",
+  "hasta": "2026-06-15 14:06",
+  "zona": "-05:00",
+  "monto": "2.5±20%",
+  "sufijo": [
+    "BmQz",
+    "Kxlo"
+  ],
+  "patron": [
+    "4kQm…7vRe"
+  ]
+}
